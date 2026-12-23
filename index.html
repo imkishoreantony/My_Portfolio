@@ -1,98 +1,164 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kishore S | Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kishore S portfolio</title>
+<meta name="description" content="Portfolio of Kishore S, a B.Tech Computer Science and Engineering (IoT) student in Chennai: projects, internships, skills and certifications.">
+<meta property="og:title" content="Kishore S portfolio">
+<meta property="og:description" content="Portfolio of Kishore S, a B.Tech Computer Science and Engineering (IoT) student in Chennai: projects, internships, skills and certifications.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b6b72'/%3E%3Cpath d='M11 7v18M22 7L12 16l10 9' stroke='%23ff7a3d' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Figtree:wght@400;600&display=swap">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
-body{background:linear-gradient(135deg,#0f172a,#1e3a8a,#7c3aed);color:#fff}
-header{padding:80px 10%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.hero h1{font-size:52px}
-.hero h1 span{color:#38bdf8}
-.hero p{margin:15px 0;font-size:18px;max-width:650px}
-.btn{display:inline-block;padding:12px 22px;background:#38bdf8;color:#001;border-radius:30px;text-decoration:none;font-weight:700}
-.cardwrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;padding:40px 10%}
-.card{background:rgba(255,255,255,.08);backdrop-filter:blur(12px);border-radius:20px;padding:24px;box-shadow:0 8px 30px rgba(0,0,0,.25)}
-.card h2{margin-bottom:12px;color:#7dd3fc}
-ul{padding-left:18px}
-footer{text-align:center;padding:30px;color:#ddd}
-.tag{display:inline-block;background:#312e81;padding:8px 14px;border-radius:18px;margin:6px}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b2529);--ink:light-dark(#10282c,#eaf5f4);--soft:light-dark(#46605f,#a9c4c3);--teal:light-dark(#0b6b72,#0d4a50);--pale:light-dark(#d9efec,#12363b);--line:light-dark(#bcd6d3,#2b5358);--hot:#ff7a3d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.08;margin:0;font-weight:600;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,42px)}h3{font-size:26px}p{margin:0;max-width:66ch}
+.band{padding:clamp(48px,7vw,88px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+a{color:inherit}:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border:2px solid var(--hot);border-radius:99px;background:var(--hot);color:#10282c;font:600 17px Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 5px 0 #b9481a;transition:transform .15s,box-shadow .15s,background .15s,color .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 #b9481a}.btn:active{transform:translateY(5px);box-shadow:0 0 0 #b9481a}.btn .ic{transition:transform .15s}.btn:hover .ic{transform:translateX(3px)}
+.btn.alt{background:#fff;border-color:#fff;color:#0b4a50;box-shadow:0 5px 0 #7fb5b3}.btn.alt:hover{box-shadow:0 7px 0 #7fb5b3}.btn.alt:active{box-shadow:0 0 0 #7fb5b3}
+.row{display:flex;flex-wrap:wrap;gap:16px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header>
+<style>
+.bar{position:sticky;top:0;z-index:9;background:light-dark(#084f55,#082f34);color:#fff;padding:0 max(5vw,16px)}
+.bar .in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:64px}
+.bar b{font:600 20px Outfit,system-ui,sans-serif;white-space:nowrap}
+nav{display:flex;gap:6px}
+nav a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:99px;text-decoration:none;font-weight:600;font-size:16px;white-space:nowrap;transition:background .2s,color .2s}
+nav a:hover{background:#ffffff2b}nav a[aria-current]{background:var(--hot);color:#10282c}
+@media(max-width:900px){nav a{padding:0 13px}nav .ic{display:none}}
+@media(max-width:700px){.bar .in{min-height:52px}nav{position:fixed;z-index:9;left:0;right:0;bottom:0;gap:2px;background:light-dark(#084f55,#082f34);padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px))}nav a{flex:1 1 0;flex-direction:column;justify-content:center;gap:3px;min-height:54px;padding:4px 0;border-radius:14px;font-size:13px}nav .ic{display:block}body{padding-bottom:72px}}
+</style>
+<div class="bar"><div class="in"><b>Kishore S</b><nav aria-label="Main"><a href="#home" aria-current="true"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg>Home</a><a href="#projects"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Projects</a><a href="#background"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18v12H3zM9 8V4h6v4M3 13h18"/></svg>Experience</a><a href="#certs"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8 14l-2 8 6-3 6 3-2-8"/></svg>Awards</a><a href="#contact"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>Contact</a></nav></div></div>
+<style>
+header{background:var(--teal);color:#fff;padding:0 max(5vw,16px)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center;padding-top:36px}
+.hero h1{font-size:clamp(36px,5vw,52px)}.hero p{font-size:19px;margin:18px 0 26px;max-width:42ch}
+.hero>svg{display:block;width:100%;height:auto}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header id="home"><div class="in">
+
 <div class="hero">
-<h1>Hi, I'm <span>Kishore S</span></h1>
-<p><strong>B.Tech Computer Science & Engineering (IoT)</strong><br>
-Third-Year Student passionate about Artificial Intelligence, IoT, Python, Web Development, and Full Stack Development.</p>
-<a class="btn" href="#contact">Contact Me</a>
-</div>
-</header>
+<div style="padding-bottom:32px"><h1>I build web apps and connected devices.</h1>
+<p>I'm Kishore, a B.Tech Computer Science and Engineering (Internet of Things) student in Chennai. My work runs from React front ends to Arduino carts.</p>
+<div class="row"><a class="btn" href="#projects">See my projects<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a><a class="btn alt" href="#contact">Contact me<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg></a></div></div>
+<svg viewBox="0 0 600 440" role="img" aria-label="Illustration of a smart shopping cart with a camera, a billing screen and a controller board">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c9a9c"/><stop offset="1" stop-color="#1a8086"/></linearGradient><clipPath id="c"><path d="M150 150H490L450 300H185Z"/></clipPath></defs>
+<path d="M60 440V190Q60 30 300 30T540 190V440Z" fill="url(#g)"/>
+<path d="M60 392H540V440H60Z" fill="#084f55"/>
+<ellipse cx="320" cy="396" rx="185" ry="11" fill="#053d42"/>
+<!-- groceries -->
+<rect x="205" y="88" width="66" height="120" rx="5" fill="#ffd9a8"/><path d="M249 88h17a5 5 0 0 1 5 5v115h-22z" fill="#f2b877"/><rect x="205" y="122" width="66" height="30" fill="#ff7a3d"/>
+<path d="M300 112q0-14 8-18V76h22v18q8 4 8 18v96h-38z" fill="#eaf5f4"/><path d="M325 76h5v18q8 4 8 18v96h-13z" fill="#b9d9d6"/><rect x="306" y="68" width="26" height="12" rx="3" fill="#ff7a3d"/>
+<circle cx="376" cy="136" r="30" fill="#ff7a3d"/><path d="M385 108a30 30 0 0 1-6 58q24-24 6-58z" fill="#d9572a"/><path d="M376 107q4-14 18-14-2 13-18 14z" fill="#d9efec"/>
+<!-- basket -->
+<path d="M150 150H490L450 300H185Z" fill="#fff" opacity=".28"/>
+<g clip-path="url(#c)" stroke="#fff" stroke-width="5"><path d="M195 150l18 150M245 150l12 150M295 150l6 150M345 150v150M395 150l-6 150M445 150l-14 150M150 190h340M150 230h340M150 268h340"/></g>
+<path d="M150 150H490L450 300H185Z" fill="none" stroke="#fff" stroke-width="10" stroke-linejoin="round"/>
+<path d="M92 128h42l54 172 -14 44H450" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M78 128h34" stroke="#ff7a3d" stroke-width="18" stroke-linecap="round"/>
+<!-- board -->
+<rect x="250" y="312" width="126" height="44" rx="5" fill="#10282c"/><rect x="264" y="323" width="34" height="22" rx="2" fill="#2c9a9c"/><path d="M308 326h56M308 334h40M308 342h50" stroke="#ff7a3d" stroke-width="3"/>
+<!-- wheels -->
+<g><circle cx="205" cy="372" r="24" fill="#10282c"/><circle cx="205" cy="372" r="10" fill="#d9efec"/><circle cx="430" cy="372" r="24" fill="#10282c"/><circle cx="430" cy="372" r="10" fill="#d9efec"/></g>
+<!-- camera -->
+<path d="M474 150V74" stroke="#fff" stroke-width="8"/><path d="M455 70L382 82 300 150H440Z" fill="#fff" opacity=".16"/>
+<rect x="446" y="48" width="58" height="40" rx="6" fill="#10282c"/><circle cx="463" cy="68" r="12" fill="#d9efec"/><circle cx="463" cy="68" r="6" fill="#0b6b72"/><circle cx="492" cy="59" r="4" fill="#ff7a3d"/>
+<!-- screen -->
+<g transform="rotate(-8 140 92)"><rect x="98" y="54" width="82" height="62" rx="7" fill="#10282c"/><rect x="105" y="61" width="68" height="48" rx="3" fill="#d9efec"/><path d="M112 72h34M112 82h26M112 92h30" stroke="#0b6b72" stroke-width="4"/><path d="M156 72h10M156 82h10M156 92h10" stroke="#ff7a3d" stroke-width="4"/></g>
+</svg>
+</div></div></header>
 
-<section class="cardwrap">
-<div class="card">
-<h2>About Me</h2>
-<p>I enjoy building practical software solutions, learning new technologies, participating in technical events, and continuously improving my programming skills.</p>
-</div>
+<style>
+#list{display:grid;gap:0;margin-top:32px}
+article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:14px 48px;padding:32px 0;border-top:1px solid var(--line)}
+article small{display:block;font-size:15px;color:var(--soft);margin-top:8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:18px 0 0}.tags li{background:var(--pale);padding:4px 12px;border-radius:4px;font-size:15px}
+@media(max-width:640px){article{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<section class="band" id="projects"><div class="in"><h2>Projects</h2><div id="list">
+<article><div><h3>AI Resume Builder</h3><small>Full-stack internship project, VDart Academy</small></div><div><p>A web app that helps people create resumes with AI. I built it during a one-month internship, with a React interface, a Django REST backend, a PostgreSQL database and Google's Gemini model.</p><ul class="tags"><li>React</li><li>Django REST</li><li>PostgreSQL</li><li>Gemini</li></ul></div></article>
+<article><div><h3>Autonomous smart shopping cart</h3><small>Team project, five members</small></div><div><p>A cart designed to follow its shopper, recognise products and handle the bill. It combines an Arduino UNO cart with an L293D motor driver, an ESP32-CAM that collects product images for recognition, and a billing app.</p><ul class="tags"><li>Arduino UNO</li><li>L293D</li><li>ESP32-CAM</li><li>Billing app</li></ul></div></article>
+<article><div><h3>StudentHub</h3><small>Web app, in development</small></div><div><p>A student registration system with separate portals for students and administrators. Planned additions include application tracking, document upload, and PDF acknowledgements with QR codes.</p><ul class="tags"><li>React</li><li>Flask</li><li>MongoDB</li></ul></div></article>
+<article><div><h3>Automata Studio</h3><small>Research paper for an IEEE conference</small></div><div><p>A web-based simulator, written in Java, for nondeterministic and deterministic finite automata (NFA and DFA), the state machines taught in theory of computation.</p><ul class="tags"><li>Java</li><li>NFA and DFA</li><li>Research</li></ul></div></article>
+</div></div></section>
 
-<div class="card">
-<h2>Skills</h2>
-<div class="tag">Python</div>
-<div class="tag">C</div>
-<div class="tag">C++</div>
-<div class="tag">Java</div>
-<div class="tag">PHP</div>
-<div class="tag">JavaScript</div>
-<div class="tag">HTML</div>
-<div class="tag">CSS</div>
-<div class="tag">MySQL</div>
-<div class="tag">IoT</div>
+<style>
+#background{background:var(--pale)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;margin-top:32px}
+.two h3{margin-bottom:8px}.two small{font-size:15px;color:var(--soft);display:block;margin-bottom:10px}
+dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:48px 0 0;padding-top:32px;border-top:1px solid var(--line)}
+dt{font-weight:600}dd{margin:4px 0 0}
+@media(max-width:640px){.two{grid-template-columns:minmax(0,1fr)}dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="background"><div class="in"><h2>Experience and education</h2>
+<div class="two">
+<div><h3>Full-stack intern, VDart Academy</h3><small>29 June to 31 July 2026, on-the-job training</small><p>Built the AI Resume Builder across the front end, API and database.</p></div>
+<div><h3>DSA in C++ intern, InternPe</h3><small>12 January to 8 February 2026</small><p>Implemented data structures and algorithms in C++, built small console projects and completed four technical assignments.</p></div>
+<div><h3>JavaScript developer intern, NSP Nexus</h3><small>5 January to 5 February 2026, virtual</small><p>Built simple interactive applications, practised debugging and code optimisation, and completed four technical assignments.</p></div>
+<div><h3>B.Tech CSE (Internet of Things)</h3><small>Currently studying</small><p>B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai.</p></div>
 </div>
+<dl><div><dt>Languages</dt><dd>Python, JavaScript, C++, Java</dd></div><div><dt>Web</dt><dd>HTML, CSS, React, Django REST Framework, Flask</dd></div><div><dt>Databases</dt><dd>MySQL, PostgreSQL, MongoDB</dd></div><div><dt>Machine learning and data</dt><dd>Machine learning with Python, data analytics, Gemini API</dd></div><div><dt>IoT and embedded</dt><dd>Arduino UNO, ESP32-CAM</dd></div><div><dt>Core concepts</dt><dd>Data structures and algorithms</dd></div><div><dt>Tools</dt><dd>Git, GitHub, Visual Studio Code</dd></div></dl>
+</div></section>
 
-<div class="card">
-<h2>Projects</h2>
-<ul>
-<li>AI-Powered Collections System</li>
-<li>Predictive Insights Report</li>
-<li>IoT Academic Projects</li>
-<li>Web Development Practice Projects</li>
-</ul>
-</div>
+<style>
+.win{background:var(--hot);color:#10282c;padding:24px 28px;border-radius:6px;margin-top:32px}.win h3{margin-bottom:4px}
+.certs{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px}
+.certs li{border-top:1px solid var(--line);padding:20px 0}.certs b{display:block;font:600 20px/1.2 Outfit,sans-serif;margin-bottom:6px}.certs span{display:block;font-size:15px;color:var(--soft)}.certs a{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:10px;padding:0 18px;border-radius:99px;background:var(--teal);color:#fff;font-weight:600;font-size:15px;text-decoration:none;transition:background .2s,color .2s}.certs a:hover{background:var(--hot);color:#10282c}.certs .ic{width:16px;height:16px}
+@media(max-width:900px){.certs{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.certs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="certs"><div class="in"><h2>Awards and certifications</h2>
+<div class="win"><h3>Winner, Chrono Voyage</h3><p>Technical competition, SSN College</p></div>
+<ul class="certs">
+<li><b>Python for Machine Learning</b><span>EduPyramids, SINE, IIT Bombay</span><span>Nov 2026, Score 94%</span></li>
+<li><b>Machine Learning Foundations</b><span>AWS Academy Graduate</span><span>Oct 2026</span><a href="https://www.credly.com/go/lQfAnMG5" target="_blank" rel="noopener" aria-label="Verify Machine Learning Foundations">Verify certificate<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L18 6M9 6h9v9"/></svg></a></li>
+<li><b>Programming with CSS, Javascript and HTML</b><span>BITS Pilani, Coursera</span><span>Oct 2026</span><a href="https://coursera.org/verify/6YBMD7NSRVDY" target="_blank" rel="noopener" aria-label="Verify Programming with CSS, Javascript and HTML">Verify certificate<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L18 6M9 6h9v9"/></svg></a></li>
+<li><b>Introduction to Data Analytics</b><span>IBM, Coursera</span><span>Aug 2026</span><a href="https://coursera.org/verify/UQ1MMGDPUWZP" target="_blank" rel="noopener" aria-label="Verify Introduction to Data Analytics">Verify certificate<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L18 6M9 6h9v9"/></svg></a></li>
+<li><b>Machine Learning with Python</b><span>IBM, Coursera</span><span>Jul 2026</span><a href="https://coursera.org/verify/GXYLIC700MT0" target="_blank" rel="noopener" aria-label="Verify Machine Learning with Python">Verify certificate<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L18 6M9 6h9v9"/></svg></a></li>
+<li><b>Cpp Training</b><span>EduPyramids, SINE, IIT Bombay</span><span>Nov 2025, Score 80%</span></li>
+<li><b>Advanced Cpp Training</b><span>EduPyramids, SINE, IIT Bombay</span><span>Apr 2025, Score 80%</span></li>
+<li><b>Python Programming with MySQL</b><span>Shine Computer Education (TCPS)</span><span>Jun 2024, Grade A+</span></li>
+<li><b>Diploma in Computer Applications</b><span>TCPS I.T. Education</span><span>Dec 2022, Grade A+</span></li>
+</ul></div></section>
 
-<div class="card">
-<h2>Certificates</h2>
-<ul>
-<li>Google Skills Boost</li>
-<li>Virtual Experience Programs</li>
-<li>Technical Workshops</li>
-<li>College Certifications</li>
-</ul>
-</div>
-
-<div class="card">
-<h2>Achievements</h2>
-<ul>
-<li>Participant in Technical Competitions</li>
-<li>Active LinkedIn Learning Profile</li>
-<li>Continuous AI & Programming Learner</li>
-</ul>
-</div>
-
-<div class="card" id="contact">
-<h2>Contact</h2>
-<p><b>Name:</b> Kishore S</p>
-<p><b>Education:</b> B.Tech CSE (IoT)</p>
-<p><b>LinkedIn:</b> www.linkedin.com/in/kishore-s-795447216</p>
-<p><b>GitHub:</b>https://github.com/imkishoreantony</p>
-<p><b>Email:</b> Kishoreantonyselvam@gmail.com</p>
-</div>
-</section>
-
-<footer>
-© 2026 Kishore S • Designed with ❤️
-</footer>
+<style>
+#contact{background:var(--teal);color:#fff}#contact p{margin-top:14px;font-size:19px}
+.top{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:32px;padding:0 18px;border:2px solid #ffffff80;border-radius:99px;font-weight:600;text-decoration:none;transition:background .2s}.top:hover{background:#ffffff2b}#mail{overflow-wrap:anywhere;user-select:all}
+@media(max-width:520px){.row .btn{width:100%}}
+</style>
+</main>
+<footer class="band" id="contact"><div class="in"><h2>Get in touch</h2><p>I'm happy to talk about internships, projects and research.</p>
+<div class="row" style="margin-top:28px"><a class="btn" href="mailto:kishoreantonyselvam@gmail.com">Email me<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg></a><button class="btn alt" id="copy" type="button"><span aria-live="polite">Copy email address</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h12v12H9zM5 15H3V3h12v2"/></svg></button><a class="btn alt" href="https://www.linkedin.com/in/kishore-s-795447216" target="_blank" rel="noopener">View LinkedIn<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L18 6M9 6h9v9"/></svg></a></div>
+<p id="mail">kishoreantonyselvam@gmail.com</p>
+<a class="top" href="#home"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M6 10l6-6 6 6"/></svg>Back to top</a>
+</div></footer>
+<script>
+{
+const links=[...document.querySelectorAll('nav a')],secs=links.map(a=>document.querySelector(a.hash));
+let busy=false;
+const mark=()=>{busy=false;
+  let n=0;secs.forEach((e,i)=>{if(e.getBoundingClientRect().top<innerHeight*.4)n=i});
+  if(scrollY>0&&innerHeight+scrollY>=document.documentElement.scrollHeight-4)n=secs.length-1;
+  links.forEach((a,i)=>i===n?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+const ask=()=>{if(!busy){busy=true;requestAnimationFrame(mark)}};
+addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);mark();
+const t=document.querySelector('#copy span');
+document.getElementById('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('kishoreantonyselvam@gmail.com');t.textContent='Email copied'}
+  catch{getSelection().selectAllChildren(document.getElementById('mail'));t.textContent='Email selected below'}
+  setTimeout(()=>t.textContent='Copy email address',2500)});
+}
+</script>
 </body>
 </html>
